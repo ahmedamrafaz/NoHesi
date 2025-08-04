@@ -1,1 +1,1 @@
-"# NoHesi" 
+A fast-paced dodging and obstacle-avoidance game with 3 challenging levels, each introducing new mechanics and controls! Test your reflexes as the difficulty ramps up with tighter spaces, faster obstacles, and more complex movement.
